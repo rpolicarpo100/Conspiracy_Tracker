@@ -1,6 +1,6 @@
 # APIs de IA «sem chave» — o que foi medido
 
-Relatório gerado por `node tools/keyless-scan.mjs` em **2026-11-16** (2026-11-16T12:56:31.383Z). Dados completos: [`docs/APIS-sem-chave.json`](APIS-sem-chave.json).
+Relatório gerado por `node tools/keyless-scan.mjs` em **2026-11-23** (2026-11-23T14:57:36.279Z). Dados completos: [`docs/APIS-sem-chave.json`](APIS-sem-chave.json).
 
 Este ficheiro é **gerado automaticamente** pelo workflow `.github/workflows/keyless-scan.yml`.
 Não editar à mão: a próxima execução substitui-o.
@@ -19,15 +19,15 @@ Fonte dos candidatos: `https://models.dev/api.json`. Nada de CAPTCHA, paywall ou
 | etapa 1 — catálogo público | nº |
 |---|---|
 | candidatos sondados | 46 |
-| `200` na lista de modelos («sem-chave») | 14 |
-| `401`/`403` («exige-chave») | 27 |
-| indeterminado | 5 |
+| `200` na lista de modelos («sem-chave») | 10 |
+| `401`/`403` («exige-chave») | 29 |
+| indeterminado | 7 |
 
 | etapa 2 — geração sem chave | nº |
 |---|---|
-| endpoints confirmados na etapa 2 | 14 |
+| endpoints confirmados na etapa 2 | 10 |
 | **geram sem chave** | **1** |
-| recusaram | 13 |
+| recusaram | 9 |
 
 ### Geram sem chave (confirmado por geração real)
 
@@ -39,23 +39,19 @@ Fonte dos candidatos: `https://models.dev/api.json`. Nada de CAPTCHA, paywall ou
 
 | fornecedor | HTTP |
 |---|---|
-| kitani | 401 |
-| novita-ai | 403 |
-| nokeep | 401 |
-| keln | 401 |
-| ovhcloud | 404 |
-| sokkan | 401 |
-| cedarllm | 401 |
-| modelscope | 401 |
-| umans-ai | 401 |
-| friendli | 401 |
-| klavo | 401 |
-| ollama-cloud | 401 |
-| prime | 401 |
+| orcarouter | 401 |
+| berget | 401 |
+| regolo-ai | 401 |
+| isoquant | 401 |
+| wafer.ai | 401 |
+| abacus | 403 |
+| iteracompute | 400 |
+| hyper | 401 |
+| sagg | 402 |
 
 ## Conclusão
 
-**Uma lista de modelos pública não é uma API de geração aberta.** 14 endpoints responderam `200` na lista de modelos e apenas 1 aceitaram gerar sem credencial. A conclusão «gera sem chave» só é tirada quando há uma resposta gerada.
+**Uma lista de modelos pública não é uma API de geração aberta.** 10 endpoints responderam `200` na lista de modelos e apenas 1 aceitaram gerar sem credencial. A conclusão «gera sem chave» só é tirada quando há uma resposta gerada.
 
 O único endpoint usado pela aplicação para analisar documentos é o declarado em
 `server/providers.mjs` (`pollinations`), com o prompt publicado em `docs/PRIVACIDADE.md`.
